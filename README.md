@@ -1,2 +1,22 @@
-# Memory-Memories
-Memory &amp; Memories is a bilingual Arabic-English cognitive stimulation and reminiscence game designed especially for older adults. It features memory matching, nostalgic pictures, traditional sayings, sound activities, and storytelling prompts in a calm, accessible, pressure-free environment, encouraging positive interaction, meaningful connections.
+# ذاكرة وذكريات | Memory & Memories
+
+لعبة ثنائية اللغة (العربية والإنجليزية) لتنشيط الذاكرة والعلاج بالاستذكار، مصممة بواجهة هادئة وخطوط كبيرة دون مؤقت أو ضغط.
+
+## النشر على GitHub Pages
+1. أنشئ مستودعاً جديداً على GitHub.
+2. ارفع جميع محتويات ملف ZIP إلى جذر المستودع، مع الحفاظ على مجلد `icons`.
+3. افتح Settings ثم Pages.
+4. اختر Deploy from a branch ثم `main` و`/(root)` واضغط Save.
+5. افتح الرابط الذي يظهر لك.
+
+## الخصائص
+- مطابقة بطاقات الذاكرة.
+- التعرف على صور وأشياء مألوفة.
+- إكمال أمثال شعبية.
+- نشاط ذاكرة الأصوات باستخدام رموز وأسماء أصوات مع قراءة صوتية.
+- أسئلة استذكار مع إمكانية كتابة الذكريات وحفظها محلياً.
+- واجهة عربية/إنجليزية، قراءة صوتية، وإحصاءات محلية.
+- يعمل دون اتصال بعد أول زيارة ناجحة عبر GitHub Pages.
+
+## الخصوصية والسلامة
+الذكريات والإحصاءات تحفظ محلياً في متصفح الجهاز ولا تُرسل إلى خادم. هذه اللعبة نشاط ترفيهي وتثقيفي داعم للتواصل، وليست أداة تشخيص أو علاج طبي، ولا تقيس القدرات الإدراكية أو تشخّص الخرف. يمكن للمشارك تخطي أي سؤال أو التوقف متى شاء.
